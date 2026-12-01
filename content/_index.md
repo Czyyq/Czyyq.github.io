@@ -24,25 +24,22 @@ sections:
       background:
         gradient_mesh:
           enable: true
-
       # Name heading sizing to accommodate long or short names
       name:
         size: md # Options: xs, sm, md, lg (default), xl
-
       # Avatar customization
       avatar:
         size: medium # Options: small (150px), medium (200px, default), large (320px), xl (400px), xxl (500px)
         shape: circle # Options: circle (default), square, rounded
- sections:
+
   - block: markdown
     content:
       title: '📚 My Research'
       subtitle: ''
       text: "My research focuses on inherited metabolic disorders and newborn screening. I aim to explore the pathogenesis of metabolic diseases and improve early screening strategies for neonates.\n\nPlease reach out to collaborate 😊"
-
-
     design:
       columns: '1'
+
   - block: collection
     id: papers
     content:
@@ -54,6 +51,7 @@ sections:
     design:
       view: article-grid
       columns: 2
+
   - block: collection
     content:
       title: Recent Publications
@@ -64,6 +62,7 @@ sections:
         exclude_featured: false
     design:
       view: list
+
   - block: collection
     id: talks
     content:
@@ -73,6 +72,7 @@ sections:
           - events
     design:
       view: card
+
   - block: collection
     id: news
     content:
@@ -102,6 +102,7 @@ sections:
       # Reduce spacing
       spacing:
         padding: [0, 0, 0, 0]
+
   - block: cta-card
     demo: true # Only display this section in the HugoBlox Kit demo site
     content:
@@ -123,4 +124,3 @@ sections:
         css_class: 'bg-gradient-to-br from-primary-500 via-primary-600 to-secondary-600 text-white shadow-2xl'
         css_style: ''
 ---
-
