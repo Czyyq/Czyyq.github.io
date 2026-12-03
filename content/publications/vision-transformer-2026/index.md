@@ -27,9 +27,6 @@ tags:
   - Newborn screening
   - Genetic screening
 featured: false
-links:
-  - title: PubMed
-    url: "https://pubmed.ncbi.nlm.nih.gov/41272832/"
 image:
   caption: "Schematic diagram of PacBio SMRT third-generation long-read sequencing for CAH gene analysis."
   focal_point: "Center"
