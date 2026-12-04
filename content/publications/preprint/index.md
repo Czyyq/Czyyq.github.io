@@ -1,11 +1,11 @@
 ---
-title: "An example preprint / working paper"
+title: "Latest publication"
 authors:
 - me
-date: "2019-04-07T00:00:00Z"
+date: "2026-10-28"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2017-01-01T00:00:00Z"
+publishDate: "2026-10-28"
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
@@ -20,16 +20,18 @@ open_access: true
 license: CC-BY-4.0
 
 funding:
-  - funder: "Wellcome Trust"
-    grant: "WT-219123/Z/19/Z"
+  - funder: "Major science and technology project of Changzhou Health Commission "
+    grant: "ZD202326"
 
-abstract: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi. Cras purus urna, suscipit quis sapien eu, pulvinar tempor diam. Quisque risus orci, mollis id ante sit amet, gravida egestas nisl. Sed ac tempus magna. Proin in dui enim. Donec condimentum, sem id dapibus fringilla, tellus enim condimentum arcu, nec volutpat est felis vel metus. Vestibulum sit amet erat at nulla eleifend gravida.
+abstract: Objectives: This study investigates the relationships between maternal factors and gestational diabetes mellitus (GDM), as well as third trimester maternal lipids and adverse pregnancy outcomes among GDM patients. Methods:This study enrolled 3,973 pregnant women, divided into a control group (n = 3166) and a GDM group (n = 807). The GDM group was further divided into well controlled (n = 152) and poorly controlled subgroups (n = 655). Univariate and multivariate logistic regression analyses were performed to evaluate factors associated with GDM risk. Baseline clinical/laboratory characteristics were compared across groups via parametric, nonparametric, and chi square tests to assess associations of third trimester maternal lipid levels with adverse pregnancy outcomes. Receiver operating characteristic analyses evaluated the predictive values of body mass index (BMI) and third trimester maternal lipid levels. Results: Age (OR = 1.069, 95% CI:1.050–1.087, p < .001), overweight (OR = 1.678 95% CI:1.396–2.013, p < .001), and obesity (OR = 2.018, 95% CI:1.511–2.677, p < .001) are key risk factors for GDM. Significant differences existed in age (p = .001), BMI (p < .001), fasting blood glucose (FBG, p < .001) and 2 hour postprandial plasma glucose (2hPPG, p = .001) across subgroups, as well as triglycerides (TG, p < .001), high density lipoprotein cholesterol (HDL C, p = .001), and free fatty acids (FFAs, p < .001) among the three groups. Subgroup analysis by lipid levels showed TG predominantly affected delivery mode (p = .031), neonatal birth weight (p = .005), and quantitative blood loss (QBL, p = .019) in GDM, while HDL C mainly influenced fetal growth curve (p = .004) and neonatal birth weight (p = .002). Subgroup analysis by triglyceride glucose index (TyG index) revealed significant differences in glycemic control (p = .002), delivery mode (p = .002), neonatal weight (p = .005), and QBL (p = .005). The area under the curve of pre pregnancy BMI for GDM complicated by hypertensive disorders of pregnancy was 0.738, third trimester BMI 0.720, and 0.709 for macrosomia prediction in non advancedage women with GDM. Conclusion:Age, overweight, and obesity are independent risk factors for GDM. Among women with GDM, third trimester lipid levels are associated with adverse pregnancy outcomes. Therefore, lipid levels should be considered in GDM clinical management, rather than focusing exclusively on glycemic control.
 
 # Summary. An optional shortened abstract.
-summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
+summary:This study of 3,973 pregnant women identifies age, overweight and obesity as independent risk factors for gestational diabetes mellitus (GDM), and shows that third-trimester lipid levels are associated with adverse pregnancy outcomes in women with GDM, suggesting that lipid profiles should be monitored alongside glycemic control in the clinical management of GDM.
 
 tags:
-- Large Language Models
+- Gestational diabetes mellitus
+- Maternal lipid
+- Adverse pregnancy outcome
 
 featured: true
 
@@ -85,4 +87,4 @@ This work is driven by the results in my [previous paper](/publications/conferen
 > [!NOTE]
 > Create your slides in Markdown - click the *Slides* button to check out the example.
 
-Add the publication's **full text** or **supplementary notes** here. You can use rich formatting such as including [code, math, and images](https://docs.hugoblox.com/content/writing-markdown-latex/).
+Add the publication's **full text** or **supplementent/writing-markdown-latex/).
