@@ -1,27 +1,28 @@
 ---
-title: 'An example conference paper'
+title: 'Transcriptomic Profiling of Human Placenta in Gestational Diabetes Mellitus at the Single-Cell Level'
 
 # Authors
 # If you created a profile for a user (e.g. the default `me` user), write the username (folder name) here
 # and it will be replaced with their full name and linked to their profile.
 authors:
-  - me
-  - Robert Ford
+  - Yuqi Yang
+  - Yue Peng
+  - Fang Guo
 
 # Author notes (optional)
 author_notes:
   - 'Equal contribution'
   - 'Equal contribution'
 
-date: '2013-07-01T00:00:00Z'
+date: '2021-05-07'
 
 # Schedule page publish date (NOT publication's date).
-publishDate: '2017-01-01T00:00:00Z'
+publishDate: '2021-05-07'
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
 # Enter a publication type from the CSL standard.
-publication_types: ['paper-conference']
+publication_types: ['ORIGINAL RESEARCH']
 
 # Publication metadata — structured fields used by citation styles and BibTeX export.
 publication:
@@ -35,11 +36,7 @@ license: CC-BY-4.0
 # Awards, honors, and recognitions. Surfaced as badges on the page and in listings.
 awards:
   - name: "Best Paper Award"
-    level: winner
-    note: "Top 5 of 8000 submissions"
-  - name: "Oral Presentation"
-    level: selected
-
+   
 # Funders and grants. Required by many funders for compliance reporting.
 funding:
   - funder: "National Science Foundation"
@@ -47,13 +44,23 @@ funding:
   - funder: "European Research Council"
     grant: "ERC-StG-101234"
 
-abstract: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi. Cras purus urna, suscipit quis sapien eu, pulvinar tempor diam. Quisque risus orci, mollis id ante sit amet, gravida egestas nisl. Sed ac tempus magna. Proin in dui enim. Donec condimentum, sem id dapibus fringilla, tellus enim condimentum arcu, nec volutpat est felis vel metus. Vestibulum sit amet erat at nulla eleifend gravida.
-
+abstract: Gestational diabetes mellitus (GDM) is associated with an increased risk of adverse
+pregnancy outcomes. Increasing evidence shows that placentation defects may play
+important roles in GDM. However, our understanding of the human placenta remains
+limited. In this study, we generated a comprehensive transcriptomic proﬁle of cellular
+signatures and transcriptomes in the human placenta in GDM using single-cell RNA
+sequencing (scRNA-seq), constructed a comprehensive cell atlas, and identiﬁed cell
+subtypes and subtype-speciﬁc marker genes. In addition, we investigated the placental
+cellular function and intercellular interactions in GDM. These ﬁndings help to elucidate the
+molecular mechanisms of GDM, and may facilitate the development of new approaches to
+GDM treatment and prevention.
 # Summary. An optional shortened abstract.
-summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
+summary: This study applied single-cell RNA sequencing to construct a cell atlas of the placenta in gestational diabetes mellitus, revealing placental cellular features and interactions to illuminate the molecular mechanisms of GDM and inform its prevention and treatment.
 
 tags:
-  - Large Language Models
+  - Gestational diabetes mellitus
+  - Single-cell RNA sequencing
+  - Placental cell atlas
 
 # Display this page in the Featured widget?
 featured: true
@@ -61,7 +68,7 @@ featured: true
 # Standard identifiers for auto-linking
 hugoblox:
   ids:
-    doi: 10.5555/123456
+    doi: 10.3389/fendo.2021.679582
 
 # Custom links
 links:
@@ -101,10 +108,3 @@ projects:
 slides: ""
 ---
 
-> [!NOTE]
-> Click the _Cite_ button above to demo the feature to enable visitors to import publication metadata into their reference management software.
-
-> [!NOTE]
-> Create your slides in Markdown - click the _Slides_ button to check out the example.
-
-Add the publication's **full text** or **supplementary notes** here. You can use rich formatting such as including [code, math, and images](https://docs.hugoblox.com/content/writing-markdown-latex/).
