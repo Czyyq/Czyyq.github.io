@@ -1,15 +1,21 @@
 ---
-title: "An example journal article"
+title: "A redeemed strategy for molecular autopsy in unexplained infant deaths"
 authors:
-- me
-- Robert Ford
+- Yuqi Yang
+- Haixin Li
+- Jingyu Zhao
+- Hui Huang
+- Bin Yu
 author_notes:
-- "Equal contribution"
-- "Equal contribution"
-date: "2015-09-01T00:00:00Z"
+- ""
+- ""
+- ""
+- ""
+- "Corresponding author"
+date: "2024-04-02T00:00:00Z"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2017-01-01T00:00:00Z"
+publishDate: "2024-04-02T00:00:00Z"
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
@@ -18,46 +24,57 @@ publication_types: ["article-journal"]
 
 # Publication metadata — structured fields used by citation styles and BibTeX export.
 publication:
-  name: "Journal of Source Themes"
-  volume: 1
-  issue: 1
+  name: "Journal of Translational Medicine"
+  volume: 22
+  issue: 325
 
 peer_reviewed: true
 open_access: true
 license: CC-BY-4.0
 
 # Awards, honors, and recognitions. Surfaced as badges on the page and in listings.
-# Note: a Test of Time award years after publication uses an explicit `date` that differs from the page date.
-awards:
-  - name: "Test of Time Award"
-    level: winner
-    date: "2025"
-    note: "Awarded for sustained impact 10 years after publication."
-  - name: "Editor's Choice"
-    level: featured
+awards: []
 
 funding:
-  - funder: "National Science Foundation"
-    grant: "NSF-1234567"
+  - funder: "Changzhou Key Laboratory of Medical Genetics"
+    grant: "CM20223012"
+  - funder: "Changzhou Health Commission Science and Technology Project"
+    grant: "QY202308"
+  - funder: "Training project for high‑level health professionals in Changzhou"
+    grant: "2022CZZY007"
 
-abstract: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi. Cras purus urna, suscipit quis sapien eu, pulvinar tempor diam. Quisque risus orci, mollis id ante sit amet, gravida egestas nisl. Sed ac tempus magna. Proin in dui enim. Donec condimentum, sem id dapibus fringilla, tellus enim condimentum arcu, nec volutpat est felis vel metus. Vestibulum sit amet erat at nulla eleifend gravida.
+abstract: >
+  The causes of child death are very complex and the diagnosis remains a significant challenge.
+  Even through extensive investigation, about 10.5% of deaths cannot be clearly explained.
+  Autopsy is considered an accurate method for investigating unexplained deaths but is poorly accepted by parents.
+  Molecular autopsy is valuable yet often limited by lack of timely sample collection.
+  Newborn‑screening‑derived neonatal dried blood spots (DBS) provide retrospective DNA resources.
+  Here we performed clinical exome sequencing (CES) on stored DBS from 36 unexplained child‑death cases.
+  Valid results were obtained for 32 cases (success rate 88.9%).
+  Disease‑related genetic variants were identified in 6 cases (18.8%, 95%CI 7.2‑36.4%), including SNVs and CNVs.
+  Variants of uncertain significance were detected in additional nine cases (28.1%).
+  Our study demonstrates that archived newborn DBS enables remedial molecular autopsy for unexplained infant‑child deaths when fresh post‑mortem samples are unavailable.
 
-# Summary. An optional shortened abstract.
-summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
+summary: >
+  Retrospective clinical exome sequencing on stored newborn‑screening dried blood spots offers a feasible remedial molecular‑autopsy approach for unexplained paediatric deaths, identifying causal genetic variants in 18.8 % of cases.
 
 tags:
-- Source Themes
+- molecular autopsy
+- dried blood spot
+- clinical exome sequencing
+- unexplained child death
+- newborn screening
 featured: false
 
 hugoblox:
   ids:
-    arxiv: 1512.04133v1
+    doi: 10.1186/s12967-024-05130-w
 
 links:
   - type: pdf
-    url: http://arxiv.org/pdf/1512.04133v1
+    url: https://doi.org/10.1186/s12967-024-05130-w
   - type: code
-    url: https://github.com/HugoBlox/kit
+    url: ""
   - type: dataset
     url: ""
   - type: poster
@@ -65,38 +82,23 @@ links:
   - type: project
     url: ""
   - type: slides
-    url: https://www.slideshare.net/
+    url: ""
   - type: source
     url: ""
   - type: video
     url: ""
 
 # Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder. 
 image:
-  caption: 'Image credit: [**Unsplash**](https://unsplash.com/photos/jdD8gXaTZsc)'
+  caption: ''
   focal_point: ""
   preview_only: false
 
-# Associated Projects (optional).
-#   Associate this publication with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `internal-project` references `content/projects/internal-project/index.md`.
-#   Otherwise, set `projects: []`.
 projects: []
-
-# Slides (optional).
-#   Associate this publication with Markdown slides.
-#   Simply enter your slide deck's filename without extension.
-#   E.g. `slides: "example"` references `content/slides/example/index.md`.
-#   Otherwise, set `slides: ""`.
 slides: ""
 ---
 
 > [!NOTE]
 > Click the *Cite* button above to demo the feature to enable visitors to import publication metadata into their reference management software.
 
-> [!NOTE]
-> Create your slides in Markdown - click the *Slides* button to check out the example.
-
-Add the publication's **full text** or **supplementary notes** here. You can use rich formatting such as including [code, math, and images](https://docs.hugoblox.com/content/writing-markdown-latex/).
+Add the publication's **full text or abstract** here below the front‑matter.
